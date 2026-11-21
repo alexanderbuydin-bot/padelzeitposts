@@ -23,6 +23,13 @@ SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else Path.home() / 'Desktop' / 'Pos
 
 # (Ordnername, neu?) – oben steht, was zuerst angezeigt wird
 ORDER = [
+    ('Legal or not - the padel rules quiz', True),
+    ('What your padel level really means', True),
+    ('You cover 3 km per padel match', True),
+    ('Americano or Mexicano', True),
+    ('16 years at No. 1', True),
+    ('Up to 3 tonnes of sand under your feet', True),
+    ('Is your racket even legal', True),
     ('Your hardest shot is their easiest ball', True),
     ('Their racket tells you the next shot', True),
     ('Sweden had more padel halls than hockey rinks', True),
