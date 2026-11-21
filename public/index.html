@@ -36,14 +36,25 @@
     </section>
     <div class="grid" id="grid"></div>
     <p class="loading" id="loading">Lade Posts …</p>
-    <section class="section" id="posted" hidden>
-      <h2 class="section__title">Schon gepostet <span class="section__count" id="posted-count"></span></h2>
-      <div class="grid" id="posted-grid"></div>
-    </section>
-    <details class="section section--trash" id="trash" hidden>
-      <summary class="section__title">Papierkorb <span class="section__count" id="trash-count"></span></summary>
-      <div class="grid" id="trash-grid"></div>
-    </details>
+    <button class="archive-toggle" id="archive-toggle" type="button" aria-controls="archive" aria-expanded="false" hidden>
+      <span id="archive-label">Alle Posts anzeigen</span>
+      <span class="section__count" id="archive-count"></span>
+    </button>
+    <!-- Ältere Runden, Gepostetes und Papierkorb: zugeklappt, damit oben nur die aktuelle Runde steht -->
+    <div class="archive" id="archive" hidden>
+      <section class="section" id="older" hidden>
+        <h2 class="section__title">Ältere Posts <span class="section__count" id="older-count"></span></h2>
+        <div class="grid" id="older-grid"></div>
+      </section>
+      <section class="section" id="posted" hidden>
+        <h2 class="section__title">Schon gepostet <span class="section__count" id="posted-count"></span></h2>
+        <div class="grid" id="posted-grid"></div>
+      </section>
+      <details class="section section--trash" id="trash" hidden>
+        <summary class="section__title">Papierkorb <span class="section__count" id="trash-count"></span></summary>
+        <div class="grid" id="trash-grid"></div>
+      </details>
+    </div>
   </main>
 
   <div class="sheet" id="name-sheet" hidden>

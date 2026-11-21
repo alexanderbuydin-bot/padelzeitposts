@@ -435,6 +435,40 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .section--trash[open] .section__title::after { margin-top: 4px; transform: rotate(-135deg); }
 .section .grid { margin-top: 0; }
 
+/* ---------- „Alle Posts anzeigen": ältere Runden zugeklappt ---------- */
+
+.archive-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 440px;
+  height: 54px;
+  margin: 32px auto 0;
+  padding: 0 22px;
+  border: 1.5px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  font-size: 16px;
+  font-weight: 750;
+}
+.archive-toggle[hidden] { display: none; }
+.archive-toggle::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  margin-top: -4px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+.archive-toggle[aria-expanded="true"]::after { margin-top: 4px; transform: rotate(-135deg); }
+.archive-toggle .section__count { background: var(--soft); }
+.archive-toggle .section__count[hidden] { display: none; }
+.archive[hidden] { display: none; }
+
 /* ---------- Abstimmen ---------- */
 
 .vote { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding-top: 6px; }

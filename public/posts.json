@@ -566,7 +566,7 @@
   {
    "id": "your-hardest-shot-is-their-easiest-ball",
    "title": "Your hardest shot is their easiest ball",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/your-hardest-shot-is-their-easiest-ball/01.jpg",
@@ -634,7 +634,7 @@
   {
    "id": "their-racket-tells-you-the-next-shot",
    "title": "Their racket tells you the next shot",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/their-racket-tells-you-the-next-shot/01.jpg",
@@ -701,7 +701,7 @@
   {
    "id": "sweden-had-more-padel-halls-than-hockey-rinks",
    "title": "Sweden had more padel halls than hockey rinks",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/sweden-had-more-padel-halls-than-hockey-rinks/01.jpg",
@@ -771,7 +771,7 @@
   {
    "id": "italy-went-from-20-padel-courts-to-10-000",
    "title": "Italy went from 20 padel courts to 10,000",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/italy-went-from-20-padel-courts-to-10-000/01.jpg",
@@ -839,7 +839,7 @@
   {
    "id": "how-the-padel-court-got-its-glass",
    "title": "How the padel court got its glass",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/how-the-padel-court-got-its-glass/01.jpg",
@@ -906,7 +906,7 @@
   {
    "id": "from-a-wooden-board-to-carbon",
    "title": "From a wooden board to carbon",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/from-a-wooden-board-to-carbon/01.jpg",
@@ -972,7 +972,7 @@
   {
    "id": "stand-on-the-wrong-side-on-purpose",
    "title": "Stand on the wrong side on purpose",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/stand-on-the-wrong-side-on-purpose/01.jpg",
@@ -1040,7 +1040,7 @@
   {
    "id": "every-point-starts-here",
    "title": "Every point starts here",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/every-point-starts-here/01.jpg",
@@ -1109,7 +1109,7 @@
   {
    "id": "your-serve-is-only-half-the-job",
    "title": "Your serve is only half the job",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/your-serve-is-only-half-the-job/01.jpg",
@@ -1178,7 +1178,7 @@
   {
    "id": "find-the-weaker-player",
    "title": "Find the weaker player",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/find-the-weaker-player/01.jpg",
@@ -1243,7 +1243,7 @@
   {
    "id": "the-middle-ball-has-an-owner",
    "title": "The middle ball has an owner",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/the-middle-ball-has-an-owner/01.jpg",
@@ -1310,7 +1310,7 @@
   {
    "id": "4-words-that-win-you-points",
    "title": "4 words that win you points",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/4-words-that-win-you-points/01.jpg",
@@ -1377,7 +1377,7 @@
   {
    "id": "40-40-who-receives",
    "title": "40-40 Who receives",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/40-40-who-receives/01.jpg",
@@ -1443,7 +1443,7 @@
   {
    "id": "how-padel-came-to-europe",
    "title": "How padel came to Europe",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/how-padel-came-to-europe/01.jpg",
@@ -1510,7 +1510,7 @@
   {
    "id": "argentina-tore-down-car-parks-for-padel",
    "title": "Argentina tore down car parks for padel",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/argentina-tore-down-car-parks-for-padel/01.jpg",
@@ -1577,7 +1577,7 @@
   {
    "id": "why-you-re-always-late-at-the-net",
    "title": "Why you're always late at the net",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/why-you-re-always-late-at-the-net/01.jpg",
@@ -1642,7 +1642,7 @@
   {
    "id": "your-volley-is-a-punch-not-a-swing",
    "title": "Your volley is a punch, not a swing",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/your-volley-is-a-punch-not-a-swing/01.jpg",
@@ -1707,7 +1707,7 @@
   {
    "id": "the-tiny-hop-before-every-shot",
    "title": "The tiny hop before every shot",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/the-tiny-hop-before-every-shot/01.jpg",
@@ -1780,7 +1780,7 @@
   {
    "id": "why-pros-don-t-smash-this-ball",
    "title": "Why pros don't smash this ball",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/why-pros-don-t-smash-this-ball/01.jpg",
@@ -1854,7 +1854,7 @@
   {
    "id": "don-t-run-to-the-glass",
    "title": "Don't run to the glass",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/don-t-run-to-the-glass/01.jpg",
@@ -1920,7 +1920,7 @@
   {
    "id": "your-lob-is-2-metres-too-short",
    "title": "Your lob is 2 metres too short",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/your-lob-is-2-metres-too-short/01.jpg",
@@ -1993,7 +1993,7 @@
   {
    "id": "every-net-team-has-3-holes",
    "title": "Every net team has 3 holes",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/every-net-team-has-3-holes/01.jpg",
@@ -2058,7 +2058,7 @@
   {
    "id": "imagine-a-rope-between-you",
    "title": "Imagine a rope between you",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/imagine-a-rope-between-you/01.jpg",
@@ -2122,7 +2122,7 @@
   {
    "id": "glass-is-in-mesh-is-out",
    "title": "Glass is in, mesh is out",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/glass-is-in-mesh-is-out/01.jpg",
@@ -2195,7 +2195,7 @@
   {
    "id": "the-safest-shot-in-padel",
    "title": "The safest shot in padel",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/the-safest-shot-in-padel/01.jpg",
@@ -2259,7 +2259,7 @@
   {
    "id": "which-padel-monster-are-you",
    "title": "Which padel monster are you",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/which-padel-monster-are-you/01.jpg",
@@ -2329,7 +2329,7 @@
   {
    "id": "what-your-partner-says-vs-what-they-mean",
    "title": "What your partner says vs what they mean",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/what-your-partner-says-vs-what-they-mean/01.jpg",
@@ -2391,7 +2391,7 @@
   {
    "id": "the-5-stages-of-losing-a-padel-match",
    "title": "The 5 stages of losing a padel match",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/the-5-stages-of-losing-a-padel-match/01.jpg",
@@ -2461,7 +2461,7 @@
   {
    "id": "we-need-a-fourth",
    "title": "We need a fourth",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/we-need-a-fourth/01.jpg",
@@ -2523,7 +2523,7 @@
   {
    "id": "you-know-you-re-addicted-to-padel-when",
    "title": "You know you're addicted to padel when",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/you-know-you-re-addicted-to-padel-when/01.jpg",
@@ -2585,7 +2585,7 @@
   {
    "id": "your-first-padel-match-vs-your-100th",
    "title": "Your first padel match vs your 100th",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/your-first-padel-match-vs-your-100th/01.jpg",
@@ -2647,7 +2647,7 @@
   {
    "id": "playing-padel-with-your-partner",
    "title": "Playing padel with your partner",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/playing-padel-with-your-partner/01.jpg",
@@ -2709,7 +2709,7 @@
   {
    "id": "padel-dictionary",
    "title": "Padel dictionary",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/padel-dictionary/01.jpg",
@@ -2771,7 +2771,7 @@
   {
    "id": "indoor-season-booking-war",
    "title": "Indoor season booking war",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/indoor-season-booking-war/01.jpg",
@@ -2833,7 +2833,7 @@
   {
    "id": "padel-partner-green-flags",
    "title": "Padel partner green flags",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/padel-partner-green-flags/01.jpg",
@@ -2895,7 +2895,7 @@
   {
    "id": "how-qatar-reshaped-pro-padel",
    "title": "How Qatar reshaped pro padel",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/how-qatar-reshaped-pro-padel/01.jpg",
@@ -2970,7 +2970,7 @@
   {
    "id": "thank-you-10k-gold-balloons",
    "title": "Thank you 10K - Gold balloons",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/thank-you-10k-gold-balloons/01.jpg",
@@ -2992,7 +2992,7 @@
   {
    "id": "thank-you-10k-stadium-confetti",
    "title": "Thank you 10K - Stadium confetti",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/thank-you-10k-stadium-confetti/01.jpg",
@@ -3014,7 +3014,7 @@
   {
    "id": "thank-you-10k-balls-spell-10k",
    "title": "Thank you 10K - Balls spell 10K",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/thank-you-10k-balls-spell-10k/01.jpg",
@@ -3036,7 +3036,7 @@
   {
    "id": "thank-you-10k-black-and-gold",
    "title": "Thank you 10K - Black and gold",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/thank-you-10k-black-and-gold/01.jpg",
@@ -3058,7 +3058,7 @@
   {
    "id": "thank-you-10k-neon-sign",
    "title": "Thank you 10K - Neon sign",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/thank-you-10k-neon-sign/01.jpg",
@@ -3080,7 +3080,7 @@
   {
    "id": "thank-you-10k-mountain-of-balls",
    "title": "Thank you 10K - Mountain of balls",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/thank-you-10k-mountain-of-balls/01.jpg",
@@ -3102,7 +3102,7 @@
   {
    "id": "thank-you-10k-thank-you-card",
    "title": "Thank you 10K - Thank-you card",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/thank-you-10k-thank-you-card/01.jpg",
@@ -3124,7 +3124,7 @@
   {
    "id": "thank-you-10k-berlin-rooftop",
    "title": "Thank you 10K - Berlin rooftop",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/thank-you-10k-berlin-rooftop/01.jpg",
@@ -3146,7 +3146,7 @@
   {
    "id": "thank-you-10k-trophy",
    "title": "Thank you 10K - Trophy",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/thank-you-10k-trophy/01.jpg",
@@ -3168,7 +3168,7 @@
   {
    "id": "thank-you-10k-racket-tap",
    "title": "Thank you 10K - Racket tap",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/thank-you-10k-racket-tap/01.jpg",
@@ -3190,7 +3190,7 @@
   {
    "id": "tennis-players-lived-9-7-years-longer",
    "title": "Tennis players lived 9.7 years longer",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/tennis-players-lived-9-7-years-longer/01.jpg",
@@ -3263,7 +3263,7 @@
   {
    "id": "football-stars-who-went-padel",
    "title": "Football stars who went padel",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/football-stars-who-went-padel/01.jpg",
@@ -3333,7 +3333,7 @@
   {
    "id": "4-hours-12-minutes",
    "title": "4 hours 12 minutes",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/4-hours-12-minutes/01.jpg",
@@ -3401,7 +3401,7 @@
   {
    "id": "padel-in-germany",
    "title": "Padel in Germany",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/padel-in-germany/01.jpg",
@@ -3471,7 +3471,7 @@
   {
    "id": "padel-vs-pickleball",
    "title": "Padel vs pickleball",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/padel-vs-pickleball/01.jpg",
@@ -3549,7 +3549,7 @@
   {
    "id": "the-padel-starter-pack",
    "title": "The padel starter pack",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/the-padel-starter-pack/01.jpg",
@@ -3619,7 +3619,7 @@
   {
    "id": "which-padel-player-are-you",
    "title": "Which padel player are you",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/which-padel-player-are-you/01.jpg",

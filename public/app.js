@@ -408,12 +408,16 @@
     }
   }
 
-  // Offene Posts oben, gepostete darunter, gelöschte im zugeklappten Papierkorb – Reihenfolge wie in posts.json
+  // Oben nur die offenen Posts der aktuellen Runde (isNew). Ältere offene, gepostete und gelöschte liegen im
+  // zugeklappten Archiv hinter „Alle Posts anzeigen" – Reihenfolge jeweils wie in posts.json.
+  let archiveSize = 0;
+
   function placeCards() {
-    const grids = { open: $('#grid'), posted: $('#posted-grid'), deleted: $('#trash-grid') };
-    const counts = { open: 0, posted: 0, deleted: 0 };
+    const grids = { open: $('#grid'), older: $('#older-grid'), posted: $('#posted-grid'), deleted: $('#trash-grid') };
+    const counts = { open: 0, older: 0, posted: 0, deleted: 0 };
     posts.forEach((p, i) => {
-      const where = statusOf(p.id);
+      const status = statusOf(p.id);
+      const where = status === 'open' && !p.isNew ? 'older' : status;
       const grid = grids[where];
       const root = cards.get(p.id).root;
       counts[where] += 1;
@@ -421,11 +425,32 @@
       const after = posts.slice(i + 1).map((q) => cards.get(q.id).root).find((r) => r.parentElement === grid);
       grid.insertBefore(root, after || null);
     });
+    $('#older').hidden = !counts.older;
+    $('#older-count').textContent = counts.older;
     $('#posted').hidden = !counts.posted;
     $('#posted-count').textContent = counts.posted;
     $('#trash').hidden = !counts.deleted;
     $('#trash-count').textContent = counts.deleted;
+    archiveSize = counts.older + counts.posted + counts.deleted;
+    renderArchiveToggle();
     scheduleScan(); // Karten können den Platz gewechselt haben
+  }
+
+  function renderArchiveToggle() {
+    const open = !$('#archive').hidden;
+    const btn = $('#archive-toggle');
+    btn.hidden = !archiveSize;
+    btn.setAttribute('aria-expanded', String(open));
+    $('#archive-label').textContent = open ? 'Ältere Posts ausblenden' : 'Alle Posts anzeigen';
+    $('#archive-count').textContent = `${archiveSize} ältere`;
+    $('#archive-count').hidden = open;
+  }
+
+  function toggleArchive() {
+    const archive = $('#archive');
+    archive.hidden = !archive.hidden;
+    renderArchiveToggle();
+    scheduleScan(); // aufgeklappte Karten bekommen ihre Slides, zugeklappte geben sie frei
   }
 
   function navButton(kind, label, aria, onClick) {
@@ -711,8 +736,8 @@
   }
 
   function updateProgress() {
-    // nur offene Posts zählen – gepostete und gelöschte sind erledigt
-    const open = posts.filter((p) => statusOf(p.id) === 'open');
+    // nur offene Posts der aktuellen Runde zählen – ältere liegen im Archiv, gepostete und gelöschte sind erledigt
+    const open = posts.filter((p) => p.isNew && statusOf(p.id) === 'open');
     const done = open.filter((p) => (state[p.id] || EMPTY).mine !== 0).length;
     $('#progress-fill').style.width = open.length ? `${(done / open.length) * 100}%` : '100%';
     $('#progress-text').textContent = !open.length ? 'Alles erledigt 🙌'
@@ -966,9 +991,11 @@
       grid.append(card.root);
       updateCard(post.id);
     }
+    placeCards(); // ältere Posts sofort ins zugeklappte Archiv, nicht erst nach dem ersten Abruf
     window.addEventListener('scroll', scheduleScan, { passive: true });
     window.addEventListener('resize', scheduleScan);
     $('#trash').addEventListener('toggle', scheduleScan);
+    $('#archive-toggle').addEventListener('click', toggleArchive);
     setInterval(() => { if (!document.hidden) scheduleScan(); }, 1000);
     scan();
     document.addEventListener('pointerdown', (e) => {
