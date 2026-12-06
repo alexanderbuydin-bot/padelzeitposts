@@ -1,9 +1,384 @@
 {
  "posts": [
   {
+   "id": "your-2026-padel-wrapped",
+   "title": "Your 2026 padel wrapped",
+   "isNew": true,
+   "slides": [
+    {
+     "src": "posts/your-2026-padel-wrapped/01.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2026-padel-wrapped/01_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2026-padel-wrapped/dl/1_cover.jpg"
+    },
+    {
+     "src": "posts/your-2026-padel-wrapped/02.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2026-padel-wrapped/02_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2026-padel-wrapped/dl/2_time_on_court.jpg"
+    },
+    {
+     "src": "posts/your-2026-padel-wrapped/03.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2026-padel-wrapped/03_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2026-padel-wrapped/dl/3_top_shot.jpg"
+    },
+    {
+     "src": "posts/your-2026-padel-wrapped/04.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2026-padel-wrapped/04_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2026-padel-wrapped/dl/4_most_used_word.jpg"
+    },
+    {
+     "src": "posts/your-2026-padel-wrapped/05.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2026-padel-wrapped/05_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2026-padel-wrapped/dl/5_top_excuse.jpg"
+    },
+    {
+     "src": "posts/your-2026-padel-wrapped/06.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2026-padel-wrapped/06_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2026-padel-wrapped/dl/6_time_slot.jpg"
+    },
+    {
+     "src": "posts/your-2026-padel-wrapped/07.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2026-padel-wrapped/07_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2026-padel-wrapped/dl/7_personality.jpg"
+    }
+   ],
+   "caption": {
+    "en": "Your 2026 padel wrapped is here. 🎁🎾\nYour year on court – honestly:\n\n⏱️ Time on court: more than you told your boss.\n🎈 Top shot: the lob you swore you'd stop hitting.\n🗣️ Most-used word: \"Yours!\" – usually a second too late.\n🙈 Top excuse: the racket. Runner-up: the sun. Indoors.\n🌙 Favourite time slot: 10 pm on a Tuesday.\n🧱 Your padel personality: The Wall.\n\nTag your partner – what's theirs? 👇\n\n#padel #padelislife #padelwrapped #padelberlin #padelzeit",
+    "de": "Dein Padel-Jahresrückblick 2026 ist da. 🎁🎾\nDein Jahr auf dem Court – ehrlich:\n\n⏱️ Zeit auf dem Court: mehr, als du deinem Chef erzählt hast.\n🎈 Top-Schlag: der Lob, den du nie mehr spielen wolltest.\n🗣️ Meistgesagtes Wort: „Deiner!\" – meistens eine Sekunde zu spät.\n🙈 Top-Ausrede: der Schläger. Platz zwei: die Sonne. In der Halle.\n🌙 Lieblingszeit: dienstags, 22 Uhr.\n🧱 Deine Padel-Persönlichkeit: Die Wand.\n\nMarkier deinen Partner – was wäre seins? 👇\n\n#padel #padelislife #padelwrapped #padelberlin #padelzeit"
+   },
+   "sources": [
+    "Humor-Post ohne Tatsachenbehauptungen. Eigene Grafik (Komponente „Wrapped\" in pz-promo/src/coachposts/cleanSlides5.tsx), bewusst ohne Logo, Namen oder Farben eines Musikdienstes."
+   ]
+  },
+  {
+   "id": "christmas-gifts-for-padel-players",
+   "title": "Christmas gifts for padel players",
+   "isNew": true,
+   "slides": [
+    {
+     "src": "posts/christmas-gifts-for-padel-players/01.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/christmas-gifts-for-padel-players/01_s.jpg",
+     "sw": 540,
+     "dl": "posts/christmas-gifts-for-padel-players/dl/1_cover.jpg"
+    },
+    {
+     "src": "posts/christmas-gifts-for-padel-players/02.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/christmas-gifts-for-padel-players/02_s.jpg",
+     "sw": 540,
+     "dl": "posts/christmas-gifts-for-padel-players/dl/2_overgrips.jpg"
+    },
+    {
+     "src": "posts/christmas-gifts-for-padel-players/03.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/christmas-gifts-for-padel-players/03_s.jpg",
+     "sw": 540,
+     "dl": "posts/christmas-gifts-for-padel-players/dl/3_balls.jpg"
+    },
+    {
+     "src": "posts/christmas-gifts-for-padel-players/04.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/christmas-gifts-for-padel-players/04_s.jpg",
+     "sw": 540,
+     "dl": "posts/christmas-gifts-for-padel-players/dl/4_court_booking.jpg"
+    },
+    {
+     "src": "posts/christmas-gifts-for-padel-players/05.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/christmas-gifts-for-padel-players/05_s.jpg",
+     "sw": 540,
+     "dl": "posts/christmas-gifts-for-padel-players/dl/5_bag.jpg"
+    },
+    {
+     "src": "posts/christmas-gifts-for-padel-players/06.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/christmas-gifts-for-padel-players/06_s.jpg",
+     "sw": 540,
+     "dl": "posts/christmas-gifts-for-padel-players/dl/6_shoes_racket.jpg"
+    },
+    {
+     "src": "posts/christmas-gifts-for-padel-players/07.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/christmas-gifts-for-padel-players/07_s.jpg",
+     "sw": 540,
+     "dl": "posts/christmas-gifts-for-padel-players/dl/7_priceless.jpg"
+    }
+   ],
+   "caption": {
+    "en": "Christmas gifts for padel players – from €5 to priceless. 🎁🎾\nSend this to whoever buys your present.\n\n✨ Under €10: fresh overgrips – about €5–9 for a 3-pack.\n🎾 Under €10: a can of balls – about €5–6 for three.\n🏟️ About €10: a court booking – a Berlin indoor court costs about €30–44 an hour, €8–11 each when four of you split it.\n🎒 Under €60: a padel bag – backpacks and thermo racket bags mostly cost €35–60.\n👟 €100+: mid-range shoes (about €70–120) or a mid-range racket (about €100–180).\n💎 Priceless: a fourth who never cancels.\n\nPrices: German shops and Berlin clubs, December 2026.\nTag the person who should read this list 👇\n\n#padel #padelislife #padelgifts #christmas #padelberlin #padelzeit",
+    "de": "Weihnachtsgeschenke für Padel-Spieler – von 5 € bis unbezahlbar. 🎁🎾\nSchick das an den, der dein Geschenk kauft.\n\n✨ Unter 10 €: frische Overgrips – rund 5–9 € für ein 3er-Pack.\n🎾 Unter 10 €: eine Dose Bälle – rund 5–6 € für drei.\n🏟️ Rund 10 €: eine Court-Buchung – ein Berliner Hallen-Court kostet etwa 30–44 € pro Stunde, also 8–11 € pro Kopf zu viert.\n🎒 Unter 60 €: eine Padel-Tasche – Rucksäcke und Thermo-Schlägertaschen kosten meist 35–60 €.\n👟 Ab 100 €: Schuhe der Mittelklasse (rund 70–120 €) oder ein Mittelklasse-Schläger (rund 100–180 €).\n💎 Unbezahlbar: ein Vierter, der nie absagt.\n\nPreise: deutsche Shops und Berliner Clubs, Dezember 2026.\nMarkier den, der diese Liste lesen sollte 👇\n\n#padel #padelislife #padelgifts #christmas #padelberlin #padelzeit"
+   },
+   "sources": [
+    "Overgrips 3er-Pack: Padel Nuestro 2,95–6,95 € (Head Prestige Pro 6,95 €, Bullpadel GB-1200 5,95 €), Wilson Pro Overgrip Padel 8,50 € (Wilson DE, Suchtreffer). https://www.padelnuestro.com/int/padel-accessories/overgrips",
+    "Bälle, Dose zu 3: Padel Nuestro – Head Padel Pro+ 5,95 €, Bullpadel Premium Pro 4,95 €, Wilson Premier 5,95 €. https://www.padelnuestro.com/int/padel-balls/cans",
+    "Court in Berlin (Halle): Padel Factory 30 €/h (Nebenzeit) bzw. 40 €/h (Hauptzeit) https://www.padelfactory.berlin/court-buchen ; PBC Center 36/44 €/h https://pbc-center.com/prices – pro Kopf zu viert rund 8–11 €.",
+    "Taschen: Thermo-Schlägertaschen typ. 35–60 € (viele Vorjahresmodelle reduziert) https://www.padelnuestro.com/int/padel-bags/racket-bags ; Rucksäcke typ. 35–60 € https://www.padelnuestro.com/int/padel-bags/backpacks",
+    "Schuhe Mittelklasse 70–120 €: Zalando „Padelschuhe\" https://www.zalando.de/padelschuhe/ ; Schläger Mittelklasse 100–180 €: padelvergleich.de (05.12.2026) https://padelvergleich.de/vergleich/besten-padelschlaeger",
+    "Hinweis: Anfang Dezember teils noch Black-Friday-Preise; deshalb überall „rund/etwa\". Keine Club- oder Markennamen auf den Folien.",
+    "Fotos KI-generiert (Google Flow, Nano Banana Pro), Grafik/Text selbst gesetzt (pz-promo/src/coachposts/cleanSlides5.tsx). Füße mit Markenstreifen per Bildausschnitt entfernt."
+   ]
+  },
+  {
+   "id": "padel-players-at-christmas",
+   "title": "Padel players at Christmas",
+   "isNew": true,
+   "slides": [
+    {
+     "src": "posts/padel-players-at-christmas/01.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-players-at-christmas/01_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-players-at-christmas/dl/1_cover.jpg"
+    },
+    {
+     "src": "posts/padel-players-at-christmas/02.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-players-at-christmas/02_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-players-at-christmas/dl/2_aunt.jpg"
+    },
+    {
+     "src": "posts/padel-players-at-christmas/03.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-players-at-christmas/03_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-players-at-christmas/dl/3_dec24.jpg"
+    },
+    {
+     "src": "posts/padel-players-at-christmas/04.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-players-at-christmas/04_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-players-at-christmas/dl/4_under_the_table.jpg"
+    },
+    {
+     "src": "posts/padel-players-at-christmas/05.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-players-at-christmas/05_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-players-at-christmas/dl/5_balls.jpg"
+    },
+    {
+     "src": "posts/padel-players-at-christmas/06.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-players-at-christmas/06_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-players-at-christmas/dl/6_dec26.jpg"
+    },
+    {
+     "src": "posts/padel-players-at-christmas/07.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-players-at-christmas/07_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-players-at-christmas/dl/7_which_one.jpg"
+    }
+   ],
+   "caption": {
+    "en": "Padel players at Christmas. 🎄🎾\nBe honest – which one is you?\n\n1️⃣ Explaining padel at dinner: \"It's like tennis… but with walls.\" – \"So, squash?\"\n2️⃣ A court booked for 2 pm on Christmas Eve – \"just a quick one before dinner\".\n3️⃣ Checking for free courts under the table. Someone cancelled on the 26th – you're in.\n4️⃣ Every gift is balls – and somehow you're thrilled every single time.\n5️⃣ 26 December: \"Time to burn off the roast.\" Two sets later: still full.\n\nTag the friend who'd book a court on Christmas Eve 👇\n\n#padel #padelislife #christmas #padelhumor #padelberlin #padelzeit",
+    "de": "Padel-Spieler an Weihnachten. 🎄🎾\nGanz ehrlich – welcher bist du?\n\n1️⃣ Padel beim Essen erklären: „Wie Tennis … nur mit Wänden.\" – „Also Squash?\"\n2️⃣ Court gebucht für Heiligabend, 14 Uhr – „nur ein kurzes vor dem Essen\".\n3️⃣ Unterm Tisch nach freien Courts schauen. Jemand hat für den 26. abgesagt – du bist drin.\n4️⃣ Jedes Geschenk sind Bälle – und du freust dich jedes Mal wieder.\n5️⃣ 26. Dezember: „Jetzt wird der Braten abtrainiert.\" Zwei Sätze später: immer noch satt.\n\nMarkier den, der an Heiligabend einen Court buchen würde 👇\n\n#padel #padelislife #christmas #padelhumor #padelberlin #padelzeit"
+   },
+   "sources": [
+    "Humor-Post ohne Tatsachenbehauptungen.",
+    "Fotos KI-generiert (Google Flow, Nano Banana Pro), Grafik/Text selbst gesetzt (pz-promo/src/coachposts/cleanSlides5.tsx). Füße mit Markenstreifen per Bildausschnitt entfernt."
+   ]
+  },
+  {
+   "id": "padel-resolutions-you-will-break",
+   "title": "Padel resolutions you will break",
+   "isNew": true,
+   "slides": [
+    {
+     "src": "posts/padel-resolutions-you-will-break/01.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-resolutions-you-will-break/01_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-resolutions-you-will-break/dl/1_cover.jpg"
+    },
+    {
+     "src": "posts/padel-resolutions-you-will-break/02.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-resolutions-you-will-break/02_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-resolutions-you-will-break/dl/2_warm_up.jpg"
+    },
+    {
+     "src": "posts/padel-resolutions-you-will-break/03.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-resolutions-you-will-break/03_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-resolutions-you-will-break/dl/3_blaming.jpg"
+    },
+    {
+     "src": "posts/padel-resolutions-you-will-break/04.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-resolutions-you-will-break/04_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-resolutions-you-will-break/dl/4_late_courts.jpg"
+    },
+    {
+     "src": "posts/padel-resolutions-you-will-break/05.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-resolutions-you-will-break/05_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-resolutions-you-will-break/dl/5_stretching.jpg"
+    },
+    {
+     "src": "posts/padel-resolutions-you-will-break/06.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-resolutions-you-will-break/06_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-resolutions-you-will-break/dl/6_which_one.jpg"
+    }
+   ],
+   "caption": {
+    "en": "Padel resolutions you'll break by January 3rd. 🥂🎾\n\n1️⃣ \"I'll warm up properly.\" – January 2nd: first ball, full smash.\n2️⃣ \"I'll stop blaming my partner.\" – Lasted until the first lob over your head.\n3️⃣ \"No more 10 pm courts.\" – The only free slot? 10 pm.\n4️⃣ \"I'll stretch after every match.\" – Straight to the bar it is.\n\nWhich one breaks first? Comment your number and tag your partner 👇\n\n#padel #padelislife #newyear #padelhumor #padelberlin #padelzeit",
+    "de": "Padel-Vorsätze, die du bis zum 3. Januar brichst. 🥂🎾\n\n1️⃣ „Ich wärme mich richtig auf.\" – 2. Januar: erster Ball, voller Smash.\n2️⃣ „Ich gebe nicht mehr meinem Partner die Schuld.\" – Hielt bis zum ersten Lob über deinen Kopf.\n3️⃣ „Keine Courts mehr um 22 Uhr.\" – Der einzige freie Slot? 22 Uhr.\n4️⃣ „Ich dehne mich nach jedem Match.\" – Direkt an die Bar.\n\nWelcher bricht zuerst? Schreib deine Nummer in die Kommentare und markier deinen Partner 👇\n\n#padel #padelislife #newyear #padelhumor #padelberlin #padelzeit"
+   },
+   "sources": [
+    "Humor-Post ohne Tatsachenbehauptungen. Posten am besten zwischen 28.12. und 2.1.",
+    "Fotos KI-generiert (Google Flow, Nano Banana Pro), Grafik/Text selbst gesetzt (pz-promo/src/coachposts/cleanSlides5.tsx). Füße mit Markenstreifen per Bildausschnitt entfernt."
+   ]
+  },
+  {
+   "id": "padel-s-2026-in-7-moments",
+   "title": "Padel's 2026 in 7 moments",
+   "isNew": true,
+   "slides": [
+    {
+     "src": "posts/padel-s-2026-in-7-moments/01.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-s-2026-in-7-moments/01_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-s-2026-in-7-moments/dl/1_cover.jpg"
+    },
+    {
+     "src": "posts/padel-s-2026-in-7-moments/02.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-s-2026-in-7-moments/02_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-s-2026-in-7-moments/dl/2_star_point.jpg"
+    },
+    {
+     "src": "posts/padel-s-2026-in-7-moments/03.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-s-2026-in-7-moments/03_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-s-2026-in-7-moments/dl/3_finals_streak.jpg"
+    },
+    {
+     "src": "posts/padel-s-2026-in-7-moments/04.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-s-2026-in-7-moments/04_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-s-2026-in-7-moments/dl/4_champion_at_18.jpg"
+    },
+    {
+     "src": "posts/padel-s-2026-in-7-moments/05.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-s-2026-in-7-moments/05_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-s-2026-in-7-moments/dl/5_three_games.jpg"
+    },
+    {
+     "src": "posts/padel-s-2026-in-7-moments/06.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-s-2026-in-7-moments/06_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-s-2026-in-7-moments/dl/6_forty_million.jpg"
+    },
+    {
+     "src": "posts/padel-s-2026-in-7-moments/07.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-s-2026-in-7-moments/07_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-s-2026-in-7-moments/dl/7_four_majors.jpg"
+    },
+    {
+     "src": "posts/padel-s-2026-in-7-moments/08.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-s-2026-in-7-moments/08_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-s-2026-in-7-moments/dl/8_euros_2029.jpg"
+    },
+    {
+     "src": "posts/padel-s-2026-in-7-moments/09.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-s-2026-in-7-moments/09_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-s-2026-in-7-moments/dl/9_your_moment.jpg"
+    }
+   ],
+   "caption": {
+    "en": "Padel's 2026 in 7 moments. 🏆🎾\n\n⭐ February: deuce got a new ending – two advantages, then one Star Point decides the game on the pro tour.\n🔁 The streak: Coello and Tapia reached 27 straight Premier Padel finals – the old mark was 22. It ended on 1 August.\n🥇 9 August, London: Martina Calvo, 18, became the youngest title winner in Premier Padel history.\n🏅 August to October: padel became a medal sport at the Mediterranean, South American and Asian Games.\n🌍 October: about 40 million players, 91,234 courts in 191 countries and territories, 47% women (FIP World Padel Report 2026).\n🏆 30 November: Coello and Tapia won all four 2026 Majors – and 14 titles in the season.\n🇩🇪 And the Euros are coming: FIP awarded the Euro Padel Cup 2029 to Germany – home to more than 2,000 courts.\n\nWhat was your padel moment of 2026? 👇\n\n#padel #padelislife #premierpadel #padelberlin #padelzeit",
+    "de": "Das Padel-Jahr 2026 in 7 Momenten. 🏆🎾\n\n⭐ Februar: Einstand mit neuem Ende – zwei Vorteile, dann entscheidet ein Star Point das Spiel auf der Profitour.\n🔁 Die Serie: Coello und Tapia standen in 27 Premier-Padel-Finals hintereinander – die alte Bestmarke lag bei 22. Am 1. August riss die Serie.\n🥇 9. August, London: Martina Calvo, 18, wurde die jüngste Turniersiegerin der Premier-Padel-Geschichte.\n🏅 August bis Oktober: Padel war erstmals Medaillensport bei den Mittelmeerspielen, den Südamerikaspielen und den Asienspielen.\n🌍 Oktober: rund 40 Millionen Spieler, 91.234 Courts in 191 Ländern und Gebieten, 47 % Frauen (FIP World Padel Report 2026).\n🏆 30. November: Coello und Tapia gewannen alle vier Majors 2026 – und 14 Titel in der Saison.\n🇩🇪 Und die EM kommt: Die FIP hat den Euro Padel Cup 2029 an Deutschland vergeben – inzwischen mit mehr als 2.000 Courts.\n\nWas war dein Padel-Moment 2026? 👇\n\n#padel #padelislife #premierpadel #padelberlin #padelzeit"
+   },
+   "sources": [
+    "Star Point: FIP-Beschluss 28.11.2025, ab 2026 auf Premier Padel und FIP-Touren (erstes Premier-Padel-Turnier damit: Riyadh P1, Feb. 2026). https://www.padelfip.com/wp-content/uploads/2025/12/18-december_Star-Point_ENG.pdf , https://premierpadel.com/news/premier-padel-and-international-padel-federation-unveil-2026-qatar-airways-premier-padel-tour-calendar-and-innovative-new-star-point-system-launched",
+    "27 Finals in Folge (Coello/Tapia), endete am 01.08.2026 im Halbfinale von Pretoria; bisherige Bestmarke 22 (Belasteguín/Díaz). „Rekord\" ist eine Medienzählung, keine offizielle FIP-Statistik – deshalb „old mark\". https://premierpadel.com/en/news/history-makers-in-south-africa-as-leal-guerrero-and-calvo-fernndez-reach-first-premier-padel-finals , https://www.padeladdict.com/finales-consecutivas-padel-record-bela-tapia-coello/",
+    "Martina Calvo (18 Jahre, 1 Monat, 4 Tage) gewinnt mit Claudia Fernández London P1, 09.08.2026 – jüngste Premier-Padel-Siegerin. https://www.redbull.com/int-en/premier-padel-london-p1-report , https://www.padelfip.com/2026/08/fernandez-calvo-make-history-martina-becomes-the-youngest-winner-ever-coello-tapia-are-back/",
+    "Medaillensport: Mittelmeerspiele Taranto (Finals 28.08.), Südamerikaspiele Rafaela (22.–25.09.; 2022 in Asunción ohne Medaillenwertung), Asienspiele Aichi-Nagoya (Finals 03.10.). https://www.padelfip.com/2026/08/diestro-and-gala-win-gold-for-spain-abbate-and-montiel-push-them-all-the-way-on-a-sold-out-central-court/ , https://www.lacapitalmdp.com/el-padel-entregara-medallas-en-los-juegos-odesur/ , https://www.gulf-times.com/article/734720/sport/qatars-padel-investment-pays-off-with-historic-asian-games-gold",
+    "FIP World Padel Report 2026 (12.10., FIP-Generalversammlung Madrid): rund 40 Mio. Spieler, 91.234 Courts, 191 Länder und Gebiete, 47 % Frauen – FIP-eigene Schätzungen. https://padel-magazine.co.uk/Padel-is-changing-dimensions%3A-the-impressive-figures-of-the-2026-global-report/",
+    "Alle vier Majors 2026 (Rom, Paris, Kuwait, Acapulco) für Coello/Tapia, Finale 30.11. in Acapulco; 14 Saisontitel. „Erstes Paar überhaupt\" bewusst NICHT verwendet (nur zwei Quellen). https://www.redbull.com/us-en/premier-padel-mexico-major-report-highlights , https://www.elancasti.com.ar/deportes/tapia-y-coello-ganan-su-4to-major-del-ano-y-son-record-n627151",
+    "Euro Padel Cup 2029 an Deutschland (FIP, 21.07.2026). https://www.padelfip.com/wp-content/uploads/2026/07/21-July_FIP-Euro-Padel-Cup-Host-2027-2029_ENG.pdf , https://www.sport1.de/news/mehr-sport/2026/07/padel-em-2029-in-deutschland",
+    "Courts in Deutschland: Angaben 2.000–2.700 je nach Quelle (DPV, dpa, FIP „over 2,000\") – deshalb „more than 2,000\". https://www.volksstimme.de/sport/padel-boomt-in-deutschland-gefahr-oder-segen-fur-tennis-4359178",
+    "Premier Padel Finals (Barcelona, 10.–13.12.) waren beim Erstellen noch nicht gespielt – nicht enthalten.",
+    "Fotos KI-generiert (Google Flow, Nano Banana Pro), Grafik/Text selbst gesetzt (pz-promo/src/coachposts/cleanSlides5.tsx). Füße mit Markenstreifen per Bildausschnitt entfernt. Keine echten Personen im Bild."
+   ]
+  },
+  {
    "id": "legal-or-not-the-padel-rules-quiz",
    "title": "Legal or not - the padel rules quiz",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/legal-or-not-the-padel-rules-quiz/01.jpg",
@@ -115,7 +490,7 @@
   {
    "id": "what-your-padel-level-really-means",
    "title": "What your padel level really means",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/what-your-padel-level-really-means/01.jpg",
@@ -190,7 +565,7 @@
   {
    "id": "you-cover-3-km-per-padel-match",
    "title": "You cover 3 km per padel match",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/you-cover-3-km-per-padel-match/01.jpg",
@@ -266,7 +641,7 @@
   {
    "id": "americano-or-mexicano",
    "title": "Americano or Mexicano",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/americano-or-mexicano/01.jpg",
@@ -334,7 +709,7 @@
   {
    "id": "16-years-at-no-1",
    "title": "16 years at No. 1",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/16-years-at-no-1/01.jpg",
@@ -414,7 +789,7 @@
   {
    "id": "up-to-3-tonnes-of-sand-under-your-feet",
    "title": "Up to 3 tonnes of sand under your feet",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/up-to-3-tonnes-of-sand-under-your-feet/01.jpg",
@@ -493,7 +868,7 @@
   {
    "id": "is-your-racket-even-legal",
    "title": "Is your racket even legal",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/is-your-racket-even-legal/01.jpg",
