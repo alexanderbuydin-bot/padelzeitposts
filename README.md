@@ -40,6 +40,8 @@ Health-Check für Railway: `/healthz`.
 
 1. Ordner in `Desktop\Posts` anlegen: Slides als `1_….jpg`, `2_….jpg` …, dazu `Beschreibung.txt`
    mit den Abschnitten `ENGLISH`, `DEUTSCH`, optional `QUELLEN`.
+   Reel statt Karussell: `video.mp4` und `cover.jpg` (1080x1920) statt der Slides – die Karte zeigt das Titelbild,
+   das Video läuft in der Großansicht, darunter **Video** und **Cover** zum Laden.
 2. In `tools/build_posts.py` eine Zeile in `ORDER` ergänzen (oben = wird zuerst gezeigt).
 3. Bilder und `public/posts.json` neu erzeugen (braucht Pillow: `pip install pillow`):
 

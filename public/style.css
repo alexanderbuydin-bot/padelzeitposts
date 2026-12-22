@@ -268,6 +268,32 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
   -webkit-user-drag: none;
 }
 
+/* Reel: Titelbild mit Abspielzeichen, läuft in der Großansicht */
+.slides--video .slide { cursor: pointer; }
+.slides--video .dots, .slides--video .nav { display: none; }
+.play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 76px;
+  height: 76px;
+  margin: -38px 0 0 -38px;
+  border: 2px solid rgba(255, 255, 255, .9);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, .5);
+  pointer-events: none;
+}
+.play::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 54%;
+  border: solid transparent;
+  border-width: 15px 0 15px 25px;
+  border-left-color: #fff;
+  transform: translate(-50%, -50%);
+}
+
 /* Bilder entstehen erst nahe am Bildschirm (app.js: mountSlides) – ohne Quelle bleibt das Feld dunkel */
 .slide img:not([src]), .viewer__slide img:not([src]) { visibility: hidden; }
 
@@ -617,6 +643,7 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .tool__label { overflow: hidden; text-overflow: ellipsis; }
 .tool:active { transform: scale(.96); }
 
+.tools--video { grid-template-columns: 1fr 1fr; }
 .tool--photos { color: var(--blue); background: var(--blue-soft); border-color: transparent; }
 .tool[data-state="busy"] { cursor: progress; }
 .tool[data-state="ready"] { color: #fff; background: var(--blue); animation: pulse 1.4s ease infinite; }
@@ -791,7 +818,7 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 
 .viewer__slide { position: relative; flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; }
 
-.viewer__slide img {
+.viewer__slide img, .viewer__slide video {
   position: absolute;
   top: 0;
   left: 0;

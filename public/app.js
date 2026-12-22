@@ -109,6 +109,10 @@
     return s ? s.state : 'open';
   }
 
+  function duration(sec) {
+    return `${Math.floor(sec / 60)}:${String(Math.round(sec % 60)).padStart(2, '0')}`;
+  }
+
   // ---------- Karte bauen ----------
 
   function buildCard(post) {
@@ -136,9 +140,13 @@
     const next = navButton('next', '›', 'Nächste Slide', () => goTo(track, index(track) + 1));
     slides.append(track, count, dots, prev, next);
     if (post.isNew) slides.append(el('span', 'chip chip--new', 'Neu'));
+    if (post.video) {
+      slides.classList.add('slides--video');
+      slides.append(el('span', 'play'));
+    }
 
     const show = (i) => {
-      count.textContent = `${i + 1} / ${total}`;
+      count.textContent = post.video ? `Video · ${duration(post.video.sec)}` : `${i + 1} / ${total}`;
       [...dots.children].forEach((dot, k) => dot.classList.toggle('is-active', k === i));
       prev.disabled = i === 0;
       next.disabled = i === total - 1;
@@ -520,10 +528,21 @@
 
   function buildTools(post) {
     const row = el('div', 'tools');
-    const photos = toolButton(DOWNLOAD_ICON, 'Alle Fotos', `Alle ${post.slides.length} Fotos laden`);
-    photos.btn.classList.add('tool--photos');
-    photos.btn.addEventListener('click', () => savePhotos(post, photos));
-    row.append(photos.btn);
+    if (post.video) {
+      // Einzeln, damit das iPhone beim Video „Video sichern“ und Instagram anbietet
+      row.classList.add('tools--video');
+      const video = toolButton(DOWNLOAD_ICON, 'Video', 'Video laden');
+      video.btn.classList.add('tool--photos');
+      video.btn.addEventListener('click', () => saveFiles(post, video, 'video', [post.video.dl]));
+      const cover = toolButton(DOWNLOAD_ICON, 'Cover', 'Titelbild laden');
+      cover.btn.addEventListener('click', () => saveFiles(post, cover, 'cover', [post.video.cover]));
+      row.append(video.btn, cover.btn);
+    } else {
+      const photos = toolButton(DOWNLOAD_ICON, 'Alle Fotos', `Alle ${post.slides.length} Fotos laden`);
+      photos.btn.classList.add('tool--photos');
+      photos.btn.addEventListener('click', () => saveFiles(post, photos, 'photos', post.slides.map((s) => s.dl)));
+      row.append(photos.btn);
+    }
     for (const [lang, label, aria] of [['en', 'Text EN', 'Englischen Text kopieren'], ['de', 'Text DE', 'Deutschen Text kopieren']]) {
       const tool = toolButton(COPY_ICON, label, aria);
       tool.btn.addEventListener('click', () => copyCaption(post, lang, tool));
@@ -563,24 +582,25 @@
   // Fotos einmal laden, beim zweiten Tippen liegen sie schon bereit
   const photoJobs = new Map();
 
-  function loadPhotos(post) {
-    let job = photoJobs.get(post.id);
+  function loadFiles(post, kind, urls) {
+    const key = `${post.id}/${kind}`;
+    let job = photoJobs.get(key);
     if (!job) {
       job = { done: 0, onProgress: null };
-      job.files = Promise.all(post.slides.map(async (s) => {
-        const res = await fetch(s.dl);
+      job.files = Promise.all(urls.map(async (url) => {
+        const res = await fetch(url);
         if (!res.ok) throw new Error(`Fehler ${res.status}`);
-        const file = new File([await res.blob()], s.dl.split('/').pop(), { type: 'image/jpeg' });
+        const file = new File([await res.blob()], url.split('/').pop(), { type: url.endsWith('.mp4') ? 'video/mp4' : 'image/jpeg' });
         job.done += 1;
         if (job.onProgress) job.onProgress(job.done);
         return file;
       }));
-      job.files.catch(() => photoJobs.delete(post.id));
+      job.files.catch(() => photoJobs.delete(key));
       // geladene Fotos nicht ewig im Speicher halten: nach drei Minuten wieder freigeben
       job.files.then(() => setTimeout(() => {
-        if (photoJobs.get(post.id) === job) photoJobs.delete(post.id);
+        if (photoJobs.get(key) === job) photoJobs.delete(key);
       }, 180000), () => {});
-      photoJobs.set(post.id, job);
+      photoJobs.set(key, job);
     }
     return job;
   }
@@ -590,11 +610,12 @@
     return matchMedia('(pointer: coarse)').matches && !!navigator.canShare && navigator.canShare({ files });
   }
 
-  async function savePhotos(post, tool) {
+  async function saveFiles(post, tool, kind, urls) {
     if (tool.btn.dataset.state === 'busy') return;
-    const total = post.slides.length;
-    const job = loadPhotos(post);
-    const progress = (n) => tool.show(SPINNER, `Lädt ${n}/${total}`, 'busy');
+    const total = urls.length;
+    const job = loadFiles(post, kind, urls);
+    const progress = (n) => tool.show(SPINNER, total > 1 ? `Lädt ${n}/${total}` : 'Lädt …', 'busy');
+    const download = (list) => (kind === 'photos' ? downloadZip(post, list) : downloadFile(list[0], `${post.title}${kind === 'cover' ? ' - Cover' : ''}`));
     let files;
     try {
       if (job.done < total) {
@@ -604,7 +625,7 @@
       files = await job.files;
     } catch {
       tool.reset();
-      toast('Fotos konnten nicht geladen werden – bitte nochmal tippen');
+      toast('Laden ging nicht – bitte nochmal tippen');
       return;
     } finally {
       job.onProgress = null;
@@ -620,13 +641,24 @@
           tool.show(DOWNLOAD_ICON, 'Jetzt sichern', 'ready');
         } else {
           tool.reset();
-          if (err.name !== 'AbortError') downloadZip(post, files);
+          if (err.name !== 'AbortError') download(files);
         }
       }
       return;
     }
     tool.reset();
-    downloadZip(post, files);
+    download(files);
+  }
+
+  function downloadFile(file, name) {
+    const url = URL.createObjectURL(file);
+    const link = el('a');
+    link.href = url;
+    link.download = `${name.replace(/[\\/:*?"<>|]+/g, '-')}.${file.name.split('.').pop()}`;
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
   }
 
   async function downloadZip(post, files) {
@@ -877,6 +909,15 @@
     $('#viewer-title').textContent = post.title;
     viewerTrack.replaceChildren(...post.slides.map((s, i) => {
       const slide = el('div', 'viewer__slide');
+      if (post.video) {
+        const video = el('video');
+        video.controls = true;
+        video.playsInline = true;
+        video.preload = 'metadata';
+        video.poster = post.video.poster;
+        slide.append(video);
+        return slide;
+      }
       const img = new Image();
       img.alt = `${post.title} – Slide ${i + 1} von ${post.slides.length}`;
       img.decoding = 'async';
@@ -887,6 +928,8 @@
     document.documentElement.classList.add('lock');
     viewerTrack.scrollLeft = start * viewerTrack.clientWidth;
     syncViewer();
+    const video = viewerTrack.querySelector('video');
+    if (video) video.play().catch(() => { /* Browser will erst einen Tipp auf „Abspielen“ */ });
     history.pushState({ viewer: true }, '');
     $('#viewer-close').focus({ preventScroll: true });
   }
@@ -895,7 +938,12 @@
     if (viewer.hidden) return;
     viewer.hidden = true;
     document.documentElement.classList.remove('lock');
-    [...viewerTrack.children].forEach((slide) => slide.firstChild.removeAttribute('src'));
+    [...viewerTrack.children].forEach((slide) => {
+      const media = slide.firstChild;
+      if (media.pause) media.pause();
+      media.removeAttribute('src');
+      if (media.load) media.load(); // gibt den Videospeicher sofort frei
+    });
     viewerTrack.replaceChildren();
     viewerPost = null;
     if (!fromHistory) history.back();
@@ -905,14 +953,14 @@
     if (!viewerPost) return;
     const total = viewerTrack.children.length;
     const i = index(viewerTrack);
-    $('#viewer-count').textContent = `${i + 1} / ${total}`;
+    $('#viewer-count').textContent = viewerPost.video ? '' : `${i + 1} / ${total}`;
     $('#viewer-prev').disabled = i === 0;
     $('#viewer-next').disabled = i === total - 1;
     // große Fassung nur für die gezeigte Slide und ihre Nachbarn; was weiter weg ist, wieder freigeben
     [...viewerTrack.children].forEach((slide, k) => {
       const img = slide.firstChild;
       const far = Math.abs(k - i);
-      if (far <= 1 && !img.getAttribute('src')) img.src = viewerPost.slides[k].src;
+      if (far <= 1 && !img.getAttribute('src')) img.src = viewerPost.video ? viewerPost.video.src : viewerPost.slides[k].src;
       else if (far > 2 && img.getAttribute('src')) img.removeAttribute('src');
     });
   }

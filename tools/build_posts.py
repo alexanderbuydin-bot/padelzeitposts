@@ -5,12 +5,16 @@ Aufruf:  python tools/build_posts.py [Quellordner]
 Standard-Quellordner: ~/Desktop/Posts (ein Unterordner pro Post, Slides als 1_xxx.jpg, 2_xxx.jpg …,
 dazu Beschreibung.txt mit den Abschnitten ENGLISH / DEUTSCH / QUELLEN).
 
+Reel statt Karussell: Ordner enthält video.mp4 und cover.jpg (beide 1080x1920) statt der Slides. Daraus entstehen
+eine kleine Fassung zum Ansehen (720 px), eine zum Herunterladen (1080 px) und das Titelbild im Format 3:4.
+
 Reihenfolge und „Neu"-Markierung stehen in ORDER. Neuer Post = Zeile ergänzen und Skript neu laufen lassen.
 Die Abstimmungen hängen an der Post-ID (aus dem Ordnernamen) – Ordner also nicht umbenennen.
 """
 import json
 import re
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -25,11 +29,16 @@ SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else Path.home() / 'Desktop' / 'Pos
 # True = aktuelle Runde: steht oben mit „Neu“. Alle anderen liegen hinter dem Knopf „Alle Posts anzeigen“.
 # Neue Runde: neue Zeilen oben mit True ergänzen, die bisherigen True auf False setzen.
 ORDER = [
-    ('Your 2026 padel wrapped', True),
-    ('Christmas gifts for padel players', True),
-    ('Padel players at Christmas', True),
-    ('Padel resolutions you will break', True),
-    ("Padel's 2026 in 7 moments", True),
+    ('Find the padel ball', True),
+    ('Hold your breath until this rally ends', True),
+    ('How many padel balls fill one court', True),
+    ('Your 2027 padel horoscope', True),
+    ('Padel Partnership Agreement 2027', True),
+    ('Your 2026 padel wrapped', False),
+    ('Christmas gifts for padel players', False),
+    ('Padel players at Christmas', False),
+    ('Padel resolutions you will break', False),
+    ("Padel's 2026 in 7 moments", False),
     ('Legal or not - the padel rules quiz', False),
     ('What your padel level really means', False),
     ('You cover 3 km per padel match', False),
@@ -134,6 +143,32 @@ def save(img, width, path, quality):
     return img.size
 
 
+def ffmpeg(*args):
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', *map(str, args)], check=True)
+
+
+def build_reel(src, pid):
+    """video.mp4 + cover.jpg -> eine Karte mit Titelbild und Video."""
+    out = OUT / pid
+    cover = Image.open(src / 'cover.jpg').convert('RGB')
+    w, h = cover.size
+    top = (h - w * 4 // 3) // 2                       # Ausschnitt 3:4 aus der Mitte, wie im Instagram-Raster
+    card = cover.crop((0, top, w, top + w * 4 // 3))
+    cw, ch = save(card, LARGE, out / '01.jpg', 82)
+    sw, _ = save(card, SMALL, out / '01_s.jpg', 78)
+    save(cover, 720, out / 'poster.jpg', 80)
+    save(cover, LARGE, out / 'dl' / 'cover.jpg', DOWNLOAD_QUALITY)
+    ffmpeg('-i', src / 'video.mp4', '-vf', 'scale=720:-2:flags=lanczos', '-c:v', 'libx264', '-preset', 'slow', '-crf', 25,
+           '-maxrate', '2500k', '-bufsize', '5M', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', out / 'video.mp4')
+    ffmpeg('-i', src / 'video.mp4', '-c:v', 'libx264', '-preset', 'slow', '-crf', 19, '-maxrate', '10M', '-bufsize', '20M',
+           '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out / 'dl' / f'{pid}.mp4')
+    sec = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(src / 'video.mp4')],
+                               capture_output=True, text=True, check=True).stdout)
+    slides = [{'src': f'posts/{pid}/01.jpg', 'w': cw, 'h': ch, 'small': f'posts/{pid}/01_s.jpg', 'sw': sw, 'dl': f'posts/{pid}/dl/cover.jpg'}]
+    return slides, {'src': f'posts/{pid}/video.mp4', 'poster': f'posts/{pid}/poster.jpg', 'dl': f'posts/{pid}/dl/{pid}.mp4',
+                    'cover': f'posts/{pid}/dl/cover.jpg', 'sec': round(sec, 1)}
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -145,11 +180,12 @@ def main():
             (f for f in src.iterdir() if re.match(r'^\d+_.*\.jpe?g$', f.name, re.I)),
             key=lambda f: int(f.name.split('_', 1)[0]),
         )
-        if not files:
+        reel = (src / 'video.mp4').exists()
+        if not files and not reel:
             sys.exit(f'Keine Slides in {src}')
         pid = slug(folder)
         (OUT / pid / 'dl').mkdir(parents=True)
-        slides = []
+        slides, video = build_reel(src, pid) if reel else ([], None)
         for n, f in enumerate(files, 1):
             img = Image.open(f).convert('RGB')
             big = f'{n:02d}.jpg'
@@ -163,6 +199,7 @@ def main():
         text = sections((src / 'Beschreibung.txt').read_text(encoding='utf-8'))
         sources = [s.strip() for s in text.get('QUELLEN', '').split('\n') if s.strip()]
         posts.append({
+            **({'video': video} if video else {}),
             'id': pid,
             'title': folder,
             'isNew': is_new,
@@ -170,7 +207,7 @@ def main():
             'caption': {'en': text.get('ENGLISH', ''), 'de': text.get('DEUTSCH', '')},
             'sources': sources,
         })
-        print(f'{pid}: {len(slides)} Slides')
+        print(f'{pid}: {"Video" if video else str(len(slides)) + " Slides"}')
     MANIFEST.write_text(json.dumps({'posts': posts}, ensure_ascii=False, indent=1), encoding='utf-8')
     total = sum(p.stat().st_size for p in OUT.rglob('*.jpg'))
     print(f'{len(posts)} Posts, {total / 1e6:.1f} MB -> {MANIFEST}')

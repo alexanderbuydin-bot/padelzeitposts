@@ -22,6 +22,7 @@ const MIME = {
   '.js': 'text/javascript; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
   '.jpg': 'image/jpeg',
+  '.mp4': 'video/mp4',
   '.png': 'image/png',
   '.svg': 'image/svg+xml',
   '.ico': 'image/x-icon',
@@ -248,6 +249,17 @@ async function handleApi(req, res, url) {
 
 // ---------- Statische Dateien ----------
 
+function send(req, res, file, range) {
+  if (req.method === 'HEAD') {
+    res.end();
+    return;
+  }
+  const stream = fs.createReadStream(file, range);
+  stream.on('error', () => res.destroy());
+  res.on('close', () => stream.destroy()); // Video abgebrochen oder weitergespult: Datei wieder schließen
+  stream.pipe(res);
+}
+
 function serveStatic(req, res, url) {
   let rel;
   try {
@@ -269,7 +281,7 @@ function serveStatic(req, res, url) {
     }
     const ext = path.extname(file).toLowerCase();
     // Bilder ändern sich nur mit einem neuen Deploy; Seite und Skripte immer frisch prüfen
-    const cache = ext === '.jpg' ? 'public, max-age=86400' : 'no-cache';
+    const cache = ext === '.jpg' || ext === '.mp4' ? 'public, max-age=86400' : 'no-cache';
     // Unverändert? Dann nur „304" statt der ganzen Datei – spart beim Wiederkommen mobiles Datenvolumen
     const etag = `"${st.size.toString(16)}-${Math.round(st.mtimeMs).toString(16)}"`;
     // (der Railway-Rand packt Texte selbst und schickt die Kennung dann als „W/…" zurück)
@@ -278,14 +290,30 @@ function serveStatic(req, res, url) {
       res.writeHead(304, { ETag: etag, 'Cache-Control': cache }).end();
       return;
     }
-    res.writeHead(200, {
+    const headers = {
       'Content-Type': MIME[ext] || 'application/octet-stream',
       'Content-Length': st.size,
       'Cache-Control': cache,
       ETag: etag,
-    });
-    if (req.method === 'HEAD') res.end();
-    else fs.createReadStream(file).pipe(res);
+    };
+    // Videos kommen in Stücken: ohne Teilantworten (206) spielt das iPhone sie gar nicht ab
+    if (ext === '.mp4') {
+      headers['Accept-Ranges'] = 'bytes';
+      const m = /^bytes=(\d*)-(\d*)$/.exec(String(req.headers.range || '').trim());
+      if (m && (m[1] || m[2])) {
+        const start = m[1] ? Number(m[1]) : Math.max(0, st.size - Number(m[2]));
+        const end = m[1] && m[2] ? Math.min(Number(m[2]), st.size - 1) : st.size - 1;
+        if (start > end || start >= st.size) {
+          res.writeHead(416, { 'Content-Range': `bytes */${st.size}` }).end();
+          return;
+        }
+        res.writeHead(206, { ...headers, 'Content-Length': end - start + 1, 'Content-Range': `bytes ${start}-${end}/${st.size}` });
+        send(req, res, file, { start, end });
+        return;
+      }
+    }
+    res.writeHead(200, headers);
+    send(req, res, file);
   });
 }
 

@@ -1,9 +1,259 @@
 {
  "posts": [
   {
+   "id": "find-the-padel-ball",
+   "title": "Find the padel ball",
+   "isNew": true,
+   "slides": [
+    {
+     "src": "posts/find-the-padel-ball/01.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/find-the-padel-ball/01_s.jpg",
+     "sw": 540,
+     "dl": "posts/find-the-padel-ball/dl/1_find.jpg"
+    },
+    {
+     "src": "posts/find-the-padel-ball/02.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/find-the-padel-ball/02_s.jpg",
+     "sw": 540,
+     "dl": "posts/find-the-padel-ball/dl/2_hint.jpg"
+    },
+    {
+     "src": "posts/find-the-padel-ball/03.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/find-the-padel-ball/03_s.jpg",
+     "sw": 540,
+     "dl": "posts/find-the-padel-ball/dl/3_solution.jpg"
+    }
+   ],
+   "caption": {
+    "en": "400+ baubles. One real padel ball. 🎄🎾\n\nStart your timer. The hint is on slide 2, the answer is on slide 3. No swiping before you've tried!\n\nDrop your time below 👇 and send this to the partner who claims to see every ball.\n\n#padel #padelislife #padelplayers #padelberlin #padelzeit",
+    "de": "Über 400 Christbaumkugeln. Ein echter Padelball. 🎄🎾\n\nTimer an! Der Tipp ist auf Bild 2, die Lösung auf Bild 3. Erst suchen, dann wischen!\n\nSchreib deine Zeit in die Kommentare 👇 und schick das dem Partner, der angeblich jeden Ball sieht.\n\n#padel #padelislife #padelplayers #padelberlin #padelzeit"
+   },
+   "sources": [
+    "Vorschlag: Mi, 23.12., ca. 18–19 Uhr (Weihnachtsmotiv, nach dem 26.12. zu spät).",
+    "3D-Bild aus Blender, kein Foto und keine KI. Genau ein echter Padelball (Filz, ohne Haken), unten links. 527 gut sichtbare Kugeln im Bild gezählt, deshalb „400+“."
+   ]
+  },
+  {
+   "video": {
+    "src": "posts/hold-your-breath-until-this-rally-ends/video.mp4",
+    "poster": "posts/hold-your-breath-until-this-rally-ends/poster.jpg",
+    "dl": "posts/hold-your-breath-until-this-rally-ends/dl/hold-your-breath-until-this-rally-ends.mp4",
+    "cover": "posts/hold-your-breath-until-this-rally-ends/dl/cover.jpg",
+    "sec": 26.6
+   },
+   "id": "hold-your-breath-until-this-rally-ends",
+   "title": "Hold your breath until this rally ends",
+   "isNew": true,
+   "slides": [
+    {
+     "src": "posts/hold-your-breath-until-this-rally-ends/01.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/hold-your-breath-until-this-rally-ends/01_s.jpg",
+     "sw": 540,
+     "dl": "posts/hold-your-breath-until-this-rally-ends/dl/cover.jpg"
+    }
+   ],
+   "caption": {
+    "en": "Deep breath in. And hold. 🫁🎾\n\nOne serve, no cuts, real players. The rally ends when it ends.\n\nHow far did you get? Tell us below 👇 and send it to the partner who talks through every point.\n\n🎥 Filmed at Padelzeit, January 2026\n\n#padel #padelrally #padelislife #padelberlin #padelzeit",
+    "de": "Tief einatmen. Und halten. 🫁🎾\n\nEin Aufschlag, kein Schnitt, echte Spieler. Der Ballwechsel ist vorbei, wenn er vorbei ist.\n\nWie weit bist du gekommen? Schreib es unten rein 👇 und schick es dem Partner, der bei jedem Punkt redet.\n\n🎥 Gefilmt bei Padelzeit, Januar 2026\n\n#padel #padelrally #padelislife #padelberlin #padelzeit"
+   },
+   "sources": [
+    "Vorschlag: Sa, 26.12., ca. 18–19 Uhr.",
+    "Eigene Aufnahme vom 18.01.2026, ein Ballwechsel ohne Schnitt, 20,5 Sekunden vom Aufschlag bis der Ball fällt. Originalton vom Court."
+   ]
+  },
+  {
+   "video": {
+    "src": "posts/how-many-padel-balls-fill-one-court/video.mp4",
+    "poster": "posts/how-many-padel-balls-fill-one-court/poster.jpg",
+    "dl": "posts/how-many-padel-balls-fill-one-court/dl/how-many-padel-balls-fill-one-court.mp4",
+    "cover": "posts/how-many-padel-balls-fill-one-court/dl/cover.jpg",
+    "sec": 17.9
+   },
+   "id": "how-many-padel-balls-fill-one-court",
+   "title": "How many padel balls fill one court",
+   "isNew": true,
+   "slides": [
+    {
+     "src": "posts/how-many-padel-balls-fill-one-court/01.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/how-many-padel-balls-fill-one-court/01_s.jpg",
+     "sw": 540,
+     "dl": "posts/how-many-padel-balls-fill-one-court/dl/cover.jpg"
+    }
+   ],
+   "caption": {
+    "en": "About 2.4 million. That's how many padel balls fit on one court, filled 3 metres high. 🎾\n\nHere's the maths:\n📐 20 × 10 × 3 m = 600 m³\n🎾 one ball: 6.56 cm, the middle of the official range\n📦 loose balls fill about 60% of the space, the rest is air\n⚖️ around 57.7 g each = 140 tonnes\n🥫 811,800 cans of three\n\nThree matches a week, a new can every time? See you in 5,200 years.\n\nWhat was your guess? Be honest 👇\n\n#padel #padelfacts #padelislife #padelberlin #padelzeit",
+    "de": "Rund 2,4 Millionen. So viele Padelbälle passen auf einen Court, 3 Meter hoch gefüllt. 🎾\n\nDie Rechnung:\n📐 20 × 10 × 3 m = 600 m³\n🎾 ein Ball: 6,56 cm, die Mitte der offiziellen Spanne\n📦 lose Bälle füllen etwa 60 % des Raums, der Rest ist Luft\n⚖️ rund 57,7 g pro Ball = 140 Tonnen\n🥫 811.800 Dosen mit je drei Bällen\n\nDrei Matches pro Woche, jedes Mal eine neue Dose? Dann bis in 5.200 Jahren.\n\nWas war dein Tipp? Ehrlich 👇\n\n#padel #padelfacts #padelislife #padelberlin #padelzeit"
+   },
+   "sources": [
+    "Vorschlag: Mo, 28.12., ca. 18–19 Uhr.",
+    "Eigene Rechnung: 20 × 10 × 3 m = 600 m³. Ball nach FIP-Regeln 6,35–6,77 cm und 56,0–59,4 g, jeweils die Mitte. Lose geschüttete Kugeln füllen rund 60 % → etwa 2.435.400 Bälle, 140 Tonnen, 811.800 Dosen, bei 3 Matches pro Woche rund 5.200 Jahre.",
+    "3D-Animation aus Blender, Ton aus echten Schlägen unserer Aufnahmen."
+   ]
+  },
+  {
+   "id": "your-2027-padel-horoscope",
+   "title": "Your 2027 padel horoscope",
+   "isNew": true,
+   "slides": [
+    {
+     "src": "posts/your-2027-padel-horoscope/01.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2027-padel-horoscope/01_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2027-padel-horoscope/dl/01_cover.jpg"
+    },
+    {
+     "src": "posts/your-2027-padel-horoscope/02.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2027-padel-horoscope/02_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2027-padel-horoscope/dl/02_aries.jpg"
+    },
+    {
+     "src": "posts/your-2027-padel-horoscope/03.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2027-padel-horoscope/03_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2027-padel-horoscope/dl/03_taurus.jpg"
+    },
+    {
+     "src": "posts/your-2027-padel-horoscope/04.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2027-padel-horoscope/04_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2027-padel-horoscope/dl/04_gemini.jpg"
+    },
+    {
+     "src": "posts/your-2027-padel-horoscope/05.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2027-padel-horoscope/05_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2027-padel-horoscope/dl/05_cancer.jpg"
+    },
+    {
+     "src": "posts/your-2027-padel-horoscope/06.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2027-padel-horoscope/06_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2027-padel-horoscope/dl/06_leo.jpg"
+    },
+    {
+     "src": "posts/your-2027-padel-horoscope/07.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2027-padel-horoscope/07_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2027-padel-horoscope/dl/07_virgo.jpg"
+    },
+    {
+     "src": "posts/your-2027-padel-horoscope/08.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2027-padel-horoscope/08_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2027-padel-horoscope/dl/08_libra.jpg"
+    },
+    {
+     "src": "posts/your-2027-padel-horoscope/09.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2027-padel-horoscope/09_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2027-padel-horoscope/dl/09_scorpio.jpg"
+    },
+    {
+     "src": "posts/your-2027-padel-horoscope/10.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2027-padel-horoscope/10_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2027-padel-horoscope/dl/10_sagittarius.jpg"
+    },
+    {
+     "src": "posts/your-2027-padel-horoscope/11.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2027-padel-horoscope/11_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2027-padel-horoscope/dl/11_capricorn.jpg"
+    },
+    {
+     "src": "posts/your-2027-padel-horoscope/12.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2027-padel-horoscope/12_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2027-padel-horoscope/dl/12_aquarius.jpg"
+    },
+    {
+     "src": "posts/your-2027-padel-horoscope/13.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2027-padel-horoscope/13_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2027-padel-horoscope/dl/13_pisces.jpg"
+    },
+    {
+     "src": "posts/your-2027-padel-horoscope/14.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/your-2027-padel-horoscope/14_s.jpg",
+     "sw": 540,
+     "dl": "posts/your-2027-padel-horoscope/dl/14_end.jpg"
+    }
+   ],
+   "caption": {
+    "en": "Your 2027 padel horoscope is here. 🔮🎾\n\n12 signs, zero science, painfully accurate.\n\nFind your card, then send your partner theirs. The stars accept no liability for double faults.\n\nWhat's your sign, and did we get your game right? 👇\n\n#padel #padelhoroscope #padelislife #padelberlin #padelzeit",
+    "de": "Dein Padel-Horoskop für 2027 ist da. 🔮🎾\n\n12 Sternzeichen, null Wissenschaft, schmerzhaft genau.\n\nSuch deine Karte und schick deinem Partner seine. Für Doppelfehler übernehmen die Sterne keine Haftung.\n\nWelches Sternzeichen bist du, und haben wir dein Spiel getroffen? 👇\n\n#padel #padelhoroscope #padelislife #padelberlin #padelzeit"
+   },
+   "sources": [
+    "Vorschlag: Mi, 30.12., ca. 18–19 Uhr.",
+    "Humor-Post. Zeichnungen KI-generiert (Google Flow), Texte und Layout selbst gesetzt. Beim Hochladen „KI-Info“ einschalten."
+   ]
+  },
+  {
+   "id": "padel-partnership-agreement-2027",
+   "title": "Padel Partnership Agreement 2027",
+   "isNew": true,
+   "slides": [
+    {
+     "src": "posts/padel-partnership-agreement-2027/01.jpg",
+     "w": 1080,
+     "h": 1440,
+     "small": "posts/padel-partnership-agreement-2027/01_s.jpg",
+     "sw": 540,
+     "dl": "posts/padel-partnership-agreement-2027/dl/1_padel_agreement_2027.jpg"
+    }
+   ],
+   "caption": {
+    "en": "New year, same partner? Put it in writing. 📝🎾\n\nPlayer A has already signed. Tag Player B: a comment counts as a signature.\n\nMissing a rule? Add §8 below 👇\n\n#padel #padelpartner #padelislife #padelberlin #padelzeit",
+    "de": "Neues Jahr, gleicher Partner? Dann schriftlich. 📝🎾\n\nSpieler A hat schon unterschrieben. Markiere Spieler B: Ein Kommentar gilt als Unterschrift.\n\nFehlt eine Regel? Schreib §8 in die Kommentare 👇\n\n#padel #padelpartner #padelislife #padelberlin #padelzeit"
+   },
+   "sources": [
+    "Vorschlag: Sa, 02.01.",
+    "Humor-Post, kein echter Vertrag. Hintergrundfoto KI-generiert (Google Flow), Text und Stempel selbst gesetzt. Beim Hochladen „KI-Info“ einschalten."
+   ]
+  },
+  {
    "id": "your-2026-padel-wrapped",
    "title": "Your 2026 padel wrapped",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/your-2026-padel-wrapped/01.jpg",
@@ -73,7 +323,7 @@
   {
    "id": "christmas-gifts-for-padel-players",
    "title": "Christmas gifts for padel players",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/christmas-gifts-for-padel-players/01.jpg",
@@ -149,7 +399,7 @@
   {
    "id": "padel-players-at-christmas",
    "title": "Padel players at Christmas",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/padel-players-at-christmas/01.jpg",
@@ -220,7 +470,7 @@
   {
    "id": "padel-resolutions-you-will-break",
    "title": "Padel resolutions you will break",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/padel-resolutions-you-will-break/01.jpg",
@@ -283,7 +533,7 @@
   {
    "id": "padel-s-2026-in-7-moments",
    "title": "Padel's 2026 in 7 moments",
-   "isNew": true,
+   "isNew": false,
    "slides": [
     {
      "src": "posts/padel-s-2026-in-7-moments/01.jpg",
